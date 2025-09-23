@@ -1,0 +1,42 @@
+#titre1{
+    color: blue;
+    text-align: center;
+    font-weight: 900;
+    font-size: small;
+    text-decoration: underline;
+    background-color: brown;
+    border: 4px dotted #32a852;
+    padding:10px 15px 13px;
+    letter-spacing: 2px;
+    word-spacing: 6px;
+    border-radius: 50%;
+
+
+
+}
+#image{
+
+    border-radius: 50%;
+    width: 200px;
+    height: 200px;
+    
+
+
+
+
+}
+    
+#image:hover{
+
+    width: 400px;
+    height: 400px;
+}
+.l{
+
+    text-decoration: line-through;
+    font-size: large;
+    font-weight: 900;
+    text-align: end;
+    
+}
+
